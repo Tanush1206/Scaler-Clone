@@ -1,0 +1,2 @@
+Create a professional Scaler Academy clone website with header, hero section, footer, style.css, and script.js. Use the fewest tool calls possible and write all files together after creating the folder.
+Change the UI design, alignment, and colors of the existing site. Update style.css only and keep the HTML structure.

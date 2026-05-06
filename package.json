@@ -1,0 +1,22 @@
+{
+  "name": "scaler-clone-cli-agent",
+  "version": "1.0.0",
+  "description": "A conversational terminal agent that uses Gemini to generate a Scaler-inspired webpage clone.",
+  "type": "module",
+  "bin": {
+    "scaler-agent": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "check": "node --check src/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "agent",
+    "gemini",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "MIT"
+}
